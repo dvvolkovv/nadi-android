@@ -1,0 +1,18 @@
+{
+  "name": "nadi-android",
+  "version": "0.1.0",
+  "description": "Nadi — мобільний додаток Селянської партії України (Android wrapper)",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android",
+    "build": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  }
+}
